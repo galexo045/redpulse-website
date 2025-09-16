@@ -1,0 +1,26 @@
+{
+  "name": "redpulse",
+  "version": "1.0.0",
+  "description": "A platform for blood donation requests and volunteer matching.",
+  "main": "src/index.html",
+  "scripts": {
+    "start": "live-server src",
+    "test": "echo \"No tests specified\" && exit 0"
+  },
+  "keywords": [
+    "blood donation",
+    "volunteer",
+    "requestor",
+    "matching"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.17.1",
+    "mysql": "^2.18.1",
+    "nodemailer": "^6.4.11"
+  },
+  "devDependencies": {
+    "live-server": "^1.2.1"
+  }
+}

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RedPulse - Volunteer Profile</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header>
+        <h1>RedPulse Volunteer Profile</h1>
+        <nav>
+            <ul>
+                <li><a href="dashboard.html">Dashboard</a></li>
+                <li><a href="match.html">Find Matches</a></li>
+                <li><a href="logout.html">Logout</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="profile-info">
+            <h2>Your Profile</h2>
+            <div id="profile-details">
+                <p><strong>Name:</strong> <span id="volunteer-name"></span></p>
+                <p><strong>Email:</strong> <span id="volunteer-email"></span></p>
+                <p><strong>Blood Group:</strong> <span id="volunteer-blood-group"></span></p>
+                <p><strong>Locality:</strong> <span id="volunteer-locality"></span></p>
+                <p><strong>Donation Count:</strong> <span id="donation-count"></span></p>
+                <p><strong>Reward Level:</strong> <span id="reward-level"></span></p>
+            </div>
+        </section>
+        <section class="donation-history">
+            <h2>Donation History</h2>
+            <table id="donation-table">
+                <thead>
+                    <tr>
+                        <th>Date</th>
+                        <th>Location</th>
+                        <th>Blood Group</th>
+                    </tr>
+                </thead>
+                <tbody id="donation-history-body">
+                    <!-- Donation history will be populated here -->
+                </tbody>
+            </table>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2023 RedPulse. All rights reserved.</p>
+    </footer>
+    <script src="js/main.js"></script>
+    <script src="js/rewards.js"></script>
+    <script>
+        // Fetch and display volunteer profile information and donation history
+        document.addEventListener('DOMContentLoaded', function() {
+            // Fetch profile data from the server and populate the profile-info section
+            // Fetch donation history and populate the donation-history section
+        });
+    </script>
+</body>
+</html>
